@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-26T02:28:26Z",
+  "generated_at": "2026-12-20T11:26:24Z",
   "org": "handshake-project-boson",
   "cli": {
     "min_version": "5.1.0",
@@ -636,12 +636,6 @@
       "commit_hash": "10c3b67fe7c2e73113cf8403528c443ca3845caa"
     },
     {
-      "task_repo": "boson-task-24-r2",
-      "prompt_id": "CCP10826",
-      "source_repo": "https://github.com/astronomer/dag-factory",
-      "commit_hash": "10c3b67fe7c2e73113cf8403528c443ca3845caa"
-    },
-    {
       "task_repo": "boson-task-24-r3",
       "prompt_id": "CCP10826",
       "source_repo": "https://github.com/astronomer/dag-factory",
@@ -996,12 +990,6 @@
       "commit_hash": "6c427dd40141870b9076c9a9f128eec3a7ce86bc"
     },
     {
-      "task_repo": "boson-task-27",
-      "prompt_id": "CCP10854",
-      "source_repo": "https://github.com/nextauthjs/next-auth",
-      "commit_hash": "7b35fc393da5120cc3552f19d636b14980557444"
-    },
-    {
       "task_repo": "boson-task-27-fork",
       "prompt_id": "CCP10854",
       "source_repo": "https://github.com/nextauthjs/next-auth",
@@ -1098,12 +1086,6 @@
       "commit_hash": "4f411281417e88660bea1c1a1749aa71ae0bd60f"
     },
     {
-      "task_repo": "boson-task-26-r4",
-      "prompt_id": "CCP10860",
-      "source_repo": "https://github.com/nektos/act",
-      "commit_hash": "4f411281417e88660bea1c1a1749aa71ae0bd60f"
-    },
-    {
       "task_repo": "boson-task-26-r5",
       "prompt_id": "CCP10860",
       "source_repo": "https://github.com/nektos/act",
@@ -1135,12 +1117,6 @@
     },
     {
       "task_repo": "boson-task-23-r4",
-      "prompt_id": "CCP10863",
-      "source_repo": "https://github.com/tiangolo/fastapi",
-      "commit_hash": "0cb4a8e284b450abbccb71c543ad7757de46c0b2"
-    },
-    {
-      "task_repo": "boson-task-23-r5",
       "prompt_id": "CCP10863",
       "source_repo": "https://github.com/tiangolo/fastapi",
       "commit_hash": "0cb4a8e284b450abbccb71c543ad7757de46c0b2"
@@ -1279,12 +1255,6 @@
     },
     {
       "task_repo": "boson-task-2-r4",
-      "prompt_id": "CCP10876",
-      "source_repo": "https://github.com/BurntSushi/ripgrep",
-      "commit_hash": "82313cf95849bfe425109ad9506a52154879b1b1"
-    },
-    {
-      "task_repo": "boson-task-2-r5",
       "prompt_id": "CCP10876",
       "source_repo": "https://github.com/BurntSushi/ripgrep",
       "commit_hash": "82313cf95849bfe425109ad9506a52154879b1b1"
@@ -1814,12 +1784,6 @@
       "commit_hash": "c6a381a5c45028a814309193ab5061fd60766618"
     },
     {
-      "task_repo": "boson-task-20-r4",
-      "prompt_id": "CCP10917",
-      "source_repo": "https://github.com/PokeAPI/pokeapi",
-      "commit_hash": "c6a381a5c45028a814309193ab5061fd60766618"
-    },
-    {
       "task_repo": "boson-task-20-r5",
       "prompt_id": "CCP10917",
       "source_repo": "https://github.com/PokeAPI/pokeapi",
@@ -2067,12 +2031,6 @@
       "commit_hash": "b07d146bf8477ff83edcc1429ba720ad06943688"
     },
     {
-      "task_repo": "boson-task-29-fork",
-      "prompt_id": "CCP10939",
-      "source_repo": "https://github.com/grpc/grpc-go",
-      "commit_hash": "b07d146bf8477ff83edcc1429ba720ad06943688"
-    },
-    {
       "task_repo": "boson-task-29-r2",
       "prompt_id": "CCP10939",
       "source_repo": "https://github.com/grpc/grpc-go",
@@ -2080,12 +2038,6 @@
     },
     {
       "task_repo": "boson-task-29-r3",
-      "prompt_id": "CCP10939",
-      "source_repo": "https://github.com/grpc/grpc-go",
-      "commit_hash": "b07d146bf8477ff83edcc1429ba720ad06943688"
-    },
-    {
-      "task_repo": "boson-task-29-r4",
       "prompt_id": "CCP10939",
       "source_repo": "https://github.com/grpc/grpc-go",
       "commit_hash": "b07d146bf8477ff83edcc1429ba720ad06943688"
@@ -2489,18 +2441,6 @@
       "commit_hash": "cf7e51066d6dbb974347238b77b89e8b42e99f06"
     },
     {
-      "task_repo": "boson-task-11-r2",
-      "prompt_id": "CCP10985",
-      "source_repo": "https://github.com/temporalio/temporal",
-      "commit_hash": "cf7e51066d6dbb974347238b77b89e8b42e99f06"
-    },
-    {
-      "task_repo": "boson-task-11-r3",
-      "prompt_id": "CCP10985",
-      "source_repo": "https://github.com/temporalio/temporal",
-      "commit_hash": "cf7e51066d6dbb974347238b77b89e8b42e99f06"
-    },
-    {
       "task_repo": "boson-task-11-r4",
       "prompt_id": "CCP10985",
       "source_repo": "https://github.com/temporalio/temporal",
@@ -2754,12 +2694,6 @@
       "commit_hash": "5f0c9b42c53dad51e647cbe92599f7b7dc1dde57"
     },
     {
-      "task_repo": "boson-task-18-r3",
-      "prompt_id": "CCP11014",
-      "source_repo": "https://github.com/argoproj/argo-cd",
-      "commit_hash": "5f0c9b42c53dad51e647cbe92599f7b7dc1dde57"
-    },
-    {
       "task_repo": "boson-task-18-r4",
       "prompt_id": "CCP11014",
       "source_repo": "https://github.com/argoproj/argo-cd",
@@ -2917,12 +2851,6 @@
     },
     {
       "task_repo": "boson-task-1-r3",
-      "prompt_id": "CCP11029",
-      "source_repo": "https://github.com/brettwooldridge/hikaricp",
-      "commit_hash": "a4d93f4f85517f90e632b795486d7102e933d7ff"
-    },
-    {
-      "task_repo": "boson-task-1-r4",
       "prompt_id": "CCP11029",
       "source_repo": "https://github.com/brettwooldridge/hikaricp",
       "commit_hash": "a4d93f4f85517f90e632b795486d7102e933d7ff"
